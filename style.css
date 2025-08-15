@@ -1,0 +1,94 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fdf6f6;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 500px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #d48b8b;
+    font-size: 2.5rem;
+}
+
+.habit-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.habit-form input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #f3c2c2;
+    border-radius: 5px;
+    outline: none;
+}
+
+.habit-form button {
+    background-color: #d48b8b;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.habit-form button:hover {
+    background-color: #b76c6c;
+}
+
+.habit-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.habit-card {
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #f3c2c2;
+}
+
+.habit-name {
+    flex: 1;
+    font-weight: 500;
+}
+
+.streak {
+    font-size: 1.2rem;
+    color: #ff6b6b;
+}
+
+.inline-form {
+    display: inline;
+}
+
+.btn-complete {
+    background-color: #f5a3a3;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-complete:hover {
+    background-color: #e27d7d;
+}
+
+.btn-delete {
+    background-color: transparent;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+}

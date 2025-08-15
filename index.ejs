@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Habit Tracker</h1>
+
+        <form action="/add" method="POST" class="habit-form">
+            <input type="text" name="habit" placeholder="Enter new habit" required>
+            <button type="submit">Add Habit</button>
+        </form>
+
+        <div class="habit-list">
+            <% habits.forEach((habit, index) => { %>
+                <div class="habit-card">
+                    <span class="habit-name"><%= habit.name %></span>
+                    <span class="streak">🔥 <%= habit.streak %></span>
+                    <form action="/complete/<%= index %>" method="POST" class="inline-form">
+                        <button type="submit" class="btn-complete">+1</button>
+                    </form>
+                    <form action="/delete/<%= index %>" method="POST" class="inline-form">
+                        <button type="submit" class="btn-delete">🗑️</button>
+                    </form>
+                </div>
+            <% }) %>
+        </div>
+    </div>
+</body>
+</html>
